@@ -1,0 +1,65 @@
+{
+  "personal_info": {
+    "name": "Your Name",
+    "email": "you@example.com",
+    "phone": "+1 555 0100",
+    "location": "City, State, Country",
+    "linkedin": "https://linkedin.com/in/your-profile",
+    "github": "https://github.com/your-handle",
+    "date_of_birth": "1999-01-31"
+  },
+  "education": {
+    "degree": "Bachelor of Engineering",
+    "field": "Artificial Intelligence and Machine Learning",
+    "institution": "Your University",
+    "location": "City, State",
+    "expected_graduation": "2026",
+    "cgpa": "9.0"
+  },
+  "experience_summary": "AI and Machine Learning Engineer with experience building production-ready ML systems.",
+  "experience": [
+    {
+      "company": "Company Name",
+      "role": "AI Intern",
+      "duration": "January 2025 - Present",
+      "location": "City, Country",
+      "details": [
+        "Built and deployed an AI workflow for a real business use case",
+        "Worked on model training, evaluation, and product integration"
+      ]
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "JavaScript"],
+    "frameworks": ["PyTorch", "Transformers"],
+    "tools": ["Ollama", "Docker", "FAISS"],
+    "domains": ["Generative AI", "Computer Vision"]
+  },
+  "projects": [
+    {
+      "name": "Project Name",
+      "description": "Short summary of the project and the outcome."
+    }
+  ],
+  "achievements": [
+    "Achievement or award"
+  ],
+  "work_preferences": {
+    "preferred_roles": ["AI Engineer", "ML Engineer"],
+    "employment_type": ["Full-time"],
+    "remote": "Open to remote and on-site",
+    "relocation": "Yes"
+  },
+  "common_answers": {
+    "work_authorized": "Yes",
+    "sponsorship_required": "No",
+    "notice_period": "Immediate",
+    "availability_date": "2026-07-01",
+    "start_date": "2026-07-01",
+    "date_of_birth": "1999-01-31",
+    "years_of_experience": "2+ years of hands-on AI/ML experience",
+    "current_ctc": "Not applicable",
+    "expected_ctc": "As per company standards",
+    "reason_for_applying": "I enjoy building production-ready AI systems and solving practical engineering problems."
+  }
+}

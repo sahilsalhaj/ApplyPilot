@@ -1,0 +1,37 @@
+2026-03-27 14:35:05,153 INFO [run_id=20260327_143505_153334] root:60 Logger initialized. Log file: logs/run_20260327_143505_153334.log
+2026-03-27 14:35:05,153 INFO [run_id=20260327_143505_153334] __main__:141 Starting autofill run. mode=attach profile=profile.json memory=memory.json model=llama3 ollama_url=http://localhost:11434
+2026-03-27 14:35:05,453 INFO [run_id=20260327_143505_153334] __main__:173 Attached to browser endpoint http://127.0.0.1:9222 (Chrome 146.0.7680.153).
+2026-03-27 14:35:05,834 INFO [run_id=20260327_143505_153334] form_filler:196 Detected 7 fields.
+2026-03-27 14:35:05,834 INFO [run_id=20260327_143505_153334] form_filler:201 Processing question: Education level QuestionEducation level required
+2026-03-27 14:35:05,839 INFO [run_id=20260327_143505_153334] form_filler:1391 Prepared option-selection context: summary=yes, experience=1, projects=3, skills=8, highlights=1, education=1, supporting_facts=0, certifications=0, research=0, recent_answers=0
+2026-03-27 14:35:05,839 INFO [run_id=20260327_143505_153334] ollama_client:213 Sending prompt to Ollama model and awaiting response.
+2026-03-27 14:35:24,550 INFO [run_id=20260327_143505_153334] ollama_client:236 Received answer from Ollama model.
+2026-03-27 14:35:24,550 INFO [run_id=20260327_143505_153334] ollama_client:107 Chose option: Bachelors
+2026-03-27 14:35:24,551 INFO [run_id=20260327_143505_153334] form_filler:224 Got answer: Bachelors
+2026-03-27 14:35:24,594 INFO [run_id=20260327_143505_153334] form_filler:201 Processing question: School name QuestionSchool name
+2026-03-27 14:35:24,598 INFO [run_id=20260327_143505_153334] form_filler:219 No answer found, leaving field unchanged.
+2026-03-27 14:35:24,598 INFO [run_id=20260327_143505_153334] form_filler:201 Processing question: Enter your school name
+2026-03-27 14:35:24,599 INFO [run_id=20260327_143505_153334] form_filler:551 Using deterministic answer from profile.
+2026-03-27 14:35:24,599 INFO [run_id=20260327_143505_153334] form_filler:224 Got answer: New Horizon College of Engineering
+2026-03-27 14:35:24,673 INFO [run_id=20260327_143505_153334] form_filler:201 Processing question: Area(s) of study
+2026-03-27 14:35:24,676 INFO [run_id=20260327_143505_153334] form_filler:580 Prepared LLM context: summary=yes, experience=3, projects=3, skills=8, highlights=0, education=0, supporting_facts=0, certifications=0, research=0, recent_answers=0
+2026-03-27 14:35:24,676 INFO [run_id=20260327_143505_153334] form_filler:581 Generating answer with Ollama.
+2026-03-27 14:35:24,676 INFO [run_id=20260327_143505_153334] ollama_client:77 Generating answer for question: Area(s) of study
+2026-03-27 14:35:24,676 INFO [run_id=20260327_143505_153334] ollama_client:213 Sending prompt to Ollama model and awaiting response.
+2026-03-27 14:35:56,171 INFO [run_id=20260327_143505_153334] ollama_client:236 Received answer from Ollama model.
+2026-03-27 14:35:56,172 INFO [run_id=20260327_143505_153334] form_filler:224 Got answer: My primary area of study is Artificial Intelligence (AI), with a strong focus on Machine Learning (ML). Within AI, I have hands-on experience in computer vision, generative AI, Natural Language Processing (NLP), and production ML systems. This expertise has allowed me to develop and deploy end-to-end AI solutions across edge and cloud environments, prioritizing scalability, reliability, and measurable business outcomes.
+2026-03-27 14:35:56,247 INFO [run_id=20260327_143505_153334] form_filler:201 Processing question: Are you currently a student?
+2026-03-27 14:35:56,322 INFO [run_id=20260327_143505_153334] form_filler:1385 Defaulting ambiguous yes/no option to No.
+2026-03-27 14:35:56,323 INFO [run_id=20260327_143505_153334] form_filler:224 Got answer: No
+2026-03-27 14:35:56,482 INFO [run_id=20260327_143505_153334] form_filler:201 Processing question: Expected graduation date Date: Year-Month-Day
+2026-03-27 14:35:56,482 INFO [run_id=20260327_143505_153334] form_filler:551 Using deterministic answer from profile.
+2026-03-27 14:35:56,483 INFO [run_id=20260327_143505_153334] form_filler:224 Got answer: 2026-06
+2026-03-27 14:35:56,514 ERROR [run_id=20260327_143505_153334] form_filler:229 Error filling field 'Expected graduation date Date: Year-Month-Day': ElementHandle.scroll_into_view_if_needed: Element is not attached to the DOM
+Call log:
+  - attempting scroll into view action
+    - waiting for element to be stable
+
+2026-03-27 14:35:56,514 INFO [run_id=20260327_143505_153334] form_filler:201 Processing question: Have you had relevant non-internship professional experience?
+2026-03-27 14:35:56,597 INFO [run_id=20260327_143505_153334] form_filler:1385 Defaulting ambiguous yes/no option to No.
+2026-03-27 14:35:56,597 INFO [run_id=20260327_143505_153334] form_filler:224 Got answer: No
+2026-03-27 14:35:56,712 INFO [run_id=20260327_143505_153334] __main__:203 Form autofill completed successfully.

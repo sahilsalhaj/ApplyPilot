@@ -1,0 +1,17 @@
+{
+  "First name This field is required": "Sahil",
+  "Last name This field is required": "Salhaj",
+  "Email address": "sahilsalhaj123@gmail.com",
+  "Phone number This field is required": "+91 7975897308",
+  "Address line 1 (Street address, P.O. Box, etc...) This field is required": "Durga Petals Apartment",
+  "Address line 2 (Unit, suite, etc...)": "next to Rainbow Children's Hospital, Ferns City, Doddanekundi",
+  "City This field is required": "Bangalore",
+  "Postal/Zip code This field is required": "560037",
+  "Country/Region": "India",
+  "Education level QuestionEducation level required": "Bachelors",
+  "Enter your school name": "New Horizon College of Engineering",
+  "Area(s) of study": "My primary area of study is Artificial Intelligence (AI), with a strong focus on Machine Learning (ML). Within AI, I have hands-on experience in computer vision, generative AI, Natural Language Processing (NLP), and production ML systems. This expertise has allowed me to develop and deploy end-to-end AI solutions across edge and cloud environments, prioritizing scalability, reliability, and measurable business outcomes.",
+  "Are you currently a student?": "No",
+  "Expected graduation date Date: Year-Month-Day": "2026-06",
+  "Have you had relevant non-internship professional experience?": "No"
+}

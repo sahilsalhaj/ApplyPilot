@@ -1,0 +1,266 @@
+{
+  "personal_info": {
+    "name": "Sahil Salhaj",
+    "full_name": "Sahil Salhaj",
+    "first_name": "Sahil",
+    "last_name": "Salhaj",
+    "email": "sahilsalhaj123@gmail.com",
+    "phone": "+91 7975897308",
+    "alternate_phone": "+91 8217082341",
+    "date_of_birth": "2003-10-15",
+    "gender": "Male",
+    "nationality": "Indian",
+    "location": "Bangalore, Karnataka, India",
+    "current_address": {
+      "full": "Durga Petals Apartment, next to Rainbow Children's Hospital, Ferns City, Doddanekundi, Bengaluru, Karnataka 560037",
+      "line1": "Durga Petals Apartment",
+      "line2": "next to Rainbow Children's Hospital, Ferns City, Doddanekundi",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "country": "India",
+      "pincode": "560037"
+    },
+    "permanent_address": {
+      "same_as_current": true
+    },
+    "linkedin": "https://linkedin.com/in/sahil-salhaj",
+    "github": "https://github.com/sahilsalhaj"
+  },
+
+  "experience_summary": "AI and Machine Learning Engineer with hands-on experience in computer vision, generative AI, NLP, and production ML systems. Built and deployed end-to-end AI solutions across edge and cloud environments, with a strong focus on scalability, reliability, and measurable business outcomes.",
+
+  "education": {
+    "undergraduate": {
+      "degree": "Bachelor of Engineering",
+      "field": "Artificial Intelligence and Machine Learning",
+      "institution": "New Horizon College of Engineering",
+      "location": "Bangalore, Karnataka",
+      "expected_graduation": "June 2026",
+      "expected_graduation_month": "June 2026",
+      "expected_graduation_date": "2026-06",
+      "expected_graduation_year": "2026",
+      "cgpa": "9.6"
+    },
+    "class_12": {
+      "institution": "Allen Indiranagar",
+      "board": "CBSE",
+      "year": null,
+      "percentage": null
+    },
+    "class_10": {
+      "institution": "Shishya BEML Public School",
+      "board": "CBSE",
+      "year": null,
+      "percentage": null
+    },
+    "backlogs": false,
+    "gap_years": false
+  },
+
+  "experience": {
+    "total_experience": "Nearly 2 years",
+    "relevant_experience_ai_ml": "Nearly 2 years",
+    "currently_employed": true,
+    "roles": [
+      {
+        "company": "Renault Group",
+        "role": "AI Intern",
+        "duration": "August 2025 – Present",
+        "location": "Bangalore, India",
+        "type": "Internship",
+        "details": [
+          "Developed MyReno Edge AI Assistant for Android-based in-vehicle systems with quantized small language models for real-time on-device inference, telemetry injection, offline RAG manual Q&A, voice-driven vehicle actuation, and safety validation layers",
+          "Extended the Renault assistant with optional cloud mode for advanced diagnostics, including image-based issue diagnosis and web-enabled reasoning",
+          "Designed and built a multi-class Human vs AI Code Detection system using AST-based structural analysis, entropy metrics, machine learning classification, chunk-level scoring, and explainability for large-scale repository scans",
+          "Engineered an AI-powered Log Analysis platform using adaptive sliding windows, anomaly-based ranking, multi-hop reasoning, hybrid vector plus metadata retrieval, async indexing, caching, incremental vector storage, latency tuning, and production monitoring under edge constraints"
+        ]
+      },
+      {
+        "company": "Shaun Spherix Solutions LLP",
+        "role": "Computer Vision and Deep Learning Intern",
+        "duration": "January 2025 – July 2025",
+        "location": "Bangalore, India",
+        "type": "Internship",
+        "details": [
+          "Architected and developed a full-stack AI-based beehive monitoring system integrating YOLO-based real-time threat detection and multi-model audio health classification",
+          "Deployed computer vision models on NVIDIA Jetson Orin Nano using edge computing techniques for efficient on-device inference and low-latency field monitoring",
+          "Built backend infrastructure including alert orchestration, mobile notification pipelines, and an interactive dashboard with live statistics and system insights"
+        ]
+      },
+      {
+        "company": "Volvo IT India",
+        "role": "Machine Learning Intern",
+        "duration": "October 2023 – November 2023",
+        "location": "Bangalore, India",
+        "type": "Internship",
+        "details": [
+          "Completed the Data Science Bootcamp, improving ML pipelines with EDA and hyperparameter tuning across six models",
+          "Collaborated on the Engine Management System project and improved fault prediction accuracy while reducing validation error by 12%"
+        ]
+      }
+    ]
+  },
+
+  "skills": {
+    "languages": ["Python", "JavaScript", "Java", "C", "SQL", "HTML"],
+    "frameworks": [
+      "PyTorch",
+      "TensorFlow",
+      "Transformers",
+      "LangChain",
+      "CrewAI",
+      "YOLO",
+      "OpenCV",
+      "XGBoost",
+      "Seaborn",
+      "Flask",
+      "Streamlit"
+    ],
+    "tools": [
+      "Ollama",
+      "Docker",
+      "Hugging Face",
+      "FAISS",
+      "Vector Databases",
+      "Data Analytics",
+      "Android Studio"
+    ],
+    "domains": [
+      "Computer Vision",
+      "Generative AI",
+      "Natural Language Processing",
+      "Edge AI",
+      "RAG Systems",
+      "Multi-Agent Systems"
+    ],
+    "top_skills": [
+      {
+        "name": "Python",
+        "proficiency": "Expert",
+        "years": 3
+      },
+      {
+        "name": "Machine Learning",
+        "proficiency": "Advanced",
+        "years": 2
+      },
+      {
+        "name": "Computer Vision",
+        "proficiency": "Advanced",
+        "years": 2
+      }
+    ]
+  },
+
+  "projects": [
+    {
+      "name": "CrewOps Autonomous Multi-Agent DevOps System",
+      "description": "Built an autonomous multi-agent framework using CrewAI, Python, and LLM-orchestrated automation where Planner, Executor, and Validator agents collaborate to interpret natural-language goals and synthesize executable DevOps workflows."
+    },
+    {
+      "name": "Beehive Monitoring System",
+      "description": "Architected a full-stack AI system combining YOLO-based threat detection, multi-model audio health classification, Jetson deployment, alerting, and dashboards for practical apiculture monitoring."
+    },
+    {
+      "name": "AI-Powered Student Performance Analysis Platform",
+      "description": "Developed a RAG-based evaluation system using LangChain, FAISS, structured metadata filtering, and automated reporting workflows to analyze interviews, assessments, and feedback data."
+    },
+    {
+      "name": "Proximity Detection and Safety Gear Monitoring",
+      "description": "Created a real-time computer vision system using YOLOv5, OpenCV, and PyTorch for PPE compliance, virtual hazardous zones, and immediate proximity alerts during site operations."
+    },
+    {
+      "name": "AI-Powered Chatbots",
+      "description": "Designed modular RAG and LangChain chatbots for website interaction, SQL conversion, and multimedia document analysis, improving contextual response accuracy through embeddings, query expansion, and reranking."
+    }
+  ],
+
+  "achievements": [
+    "Awarded a 10 Lakh Government Innovation Grant for developing a computer vision-based Apicultural Threat Detection System that improves bee survival rates and colony productivity",
+    "Received an additional 1 Lakh Kapila Foundation research grant for continued work on apiculture-focused AI systems and field deployment optimization",
+    "Filed patents in advanced computer vision and industrial safety systems"
+  ],
+
+  "patents": [
+    "Enhanced Apicultural Threat Detection System Leveraging Advanced Computer Vision Technologies (Application No. 202441071459 A)",
+    "Virtual Boundary Detection and Warning of Safety Zone Violations in Construction and Industrial Environments"
+  ],
+
+  "research": [
+    "Harnessing the Power of Deep Learning: Advanced Techniques in Computer Vision — IJARCCE 2024 — DOI: 10.17148/IJARCCE.2024.13614",
+    "The Internet of Things: Transforming Connectivity and Automation in the Modern World — IJARCCE 2024 — DOI: 10.17148/IJARCCE.2024.13615",
+    "Comprehensive Analysis of Advanced Techniques in Machine Learning and Deep Learning — IJARCCE 2024 — DOI: 10.17148/IJARCCE.2024.13611",
+    "System and Method for Virtual Boundary Detection and Warning of Safety Zone Violations — ICCIC 2025 — Paper ID: 1346"
+  ],
+
+  "certifications": [
+    "Udemy - Python for Data Science and Machine Learning Bootcamp",
+    "Udemy - Basic to Advanced: Retrieval-Augmented Generation (RAG)",
+    "IBM - Data Fundamentals, SQL and RDBMS 101",
+    "Cisco - JavaScript Essentials",
+    "NPTEL - OS Fundamentals, Computer Networks and IP, Agentic AI"
+  ],
+
+  "soft_skills": [
+    "Leadership",
+    "Communication",
+    "Analytical Thinking",
+    "Team Collaboration",
+    "Creative Problem Solving",
+    "Time Management",
+    "Adaptability",
+    "Flexibility"
+  ],
+
+  "work_preferences": {
+    "preferred_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Computer Vision Engineer",
+      "Generative AI Engineer"
+    ],
+    "employment_type": ["Full-time", "Internship"],
+    "remote": "Open to remote and on-site",
+    "relocation": true,
+    "preferred_locations": ["Bangalore", "Remote", "India", "International"]
+  },
+
+  "legal": {
+    "authorized_to_work_india": true,
+    "requires_sponsorship": "Only if job is outside India",
+    "future_sponsorship_required": false,
+    "background_check": true
+  },
+
+  "compensation": {
+    "current_ctc": "Not applicable (student)",
+    "expected_ctc": "As per company standards",
+    "notice_period": "Immediate",
+    "joining_availability": "Immediate"
+  },
+
+  "profiles": {
+    "github": "https://github.com/sahilsalhaj",
+    "linkedin": "https://linkedin.com/in/sahil-salhaj",
+    "leetcode": null,
+    "codeforces": null,
+    "kaggle": null
+  },
+
+  "common_answers": {
+    "tell_me_about_yourself": "AI and Machine Learning Engineer with hands-on experience in computer vision, generative AI, NLP, and production ML systems. I have built and deployed end-to-end AI solutions across edge and cloud environments, with a strong focus on scalability, reliability, and measurable business outcomes.",
+    "why_should_we_hire_you": "I bring strong hands-on experience building end-to-end AI systems, from model development to deployment on edge and cloud. My work spans computer vision, RAG systems, and generative AI, and I focus on building practical, scalable solutions that improve reliability and deliver measurable outcomes.",
+    "reason_for_applying": "I enjoy building practical AI systems that move beyond prototypes into reliable products. This role is a strong fit for my experience across RAG, computer vision, edge AI, and production ML, and it gives me the chance to contribute to meaningful real-world engineering problems.",
+    "years_of_experience": "Nearly 2 years of hands-on AI and machine learning experience across internships and real-world projects.",
+    "strengths": null,
+    "weaknesses": null,
+    "leadership_experience": "I led the architecture and core implementation of the Renault in-vehicle AI assistant, breaking the problem into deployable components, building key features end to end, and aligning technical decisions around reliability, safety validation, and performance constraints.",
+    "failure_story": null
+  },
+
+  "meta": {
+    "version": "2.0",
+    "last_updated": "2026-03-26",
+    "notes": "Optimized for AI autofill across Workday, Greenhouse, Lever, and custom ATS systems"
+  }
+}

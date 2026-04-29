@@ -1,0 +1,4 @@
+2026-03-26 14:41:48,260 INFO [run_id=20260326_144148_259959] root:60 Logger initialized. Log file: logs/run_20260326_144148_259959.log
+2026-03-26 14:41:48,261 INFO [run_id=20260326_144148_259959] ollama_client:77 Generating answer for question: Test question
+2026-03-26 14:41:48,262 INFO [run_id=20260326_144148_259959] ollama_client:213 Sending prompt to Ollama model and awaiting response.
+2026-03-26 14:41:48,262 INFO [run_id=20260326_144148_259959] ollama_client:236 Received answer from Ollama model.
